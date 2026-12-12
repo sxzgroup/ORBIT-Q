@@ -1,0 +1,14 @@
+{
+  "task": 1,
+  "trial": "challenge-01__XLDa49S",
+  "pricing_source": "https://github.com/BerriAI/litellm/blob/a96acb4e99c641cef07fbf4fe8b7834fad589912/model_prices_and_context_window.json",
+  "rates_per_million": [
+    "8",
+    "0.4",
+    "40"
+  ],
+  "cost_usd": 1.1650672,
+  "n_input_tokens": 1085171,
+  "n_output_tokens": 9352,
+  "n_cache_tokens": 1038208
+}

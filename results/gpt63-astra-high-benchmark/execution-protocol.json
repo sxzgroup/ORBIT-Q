@@ -1,0 +1,38 @@
+{
+  "base": "2187118fecc0e275efc0763c676baa8e2df57108",
+  "solver": "gpt-6.3-astra",
+  "solver_effort": "high",
+  "verifier": "gpt-6-astra",
+  "audit_effort": "high",
+  "cli": "0.177.3",
+  "image": "orbitq-tc18-codex:0.177.3-high",
+  "image_id": "sha256:e4015b2a03b9e53a785fb7e795d250830007de8d317712c147c6d21fe6c13bfa",
+  "framework": "TensorCircuit 1.8.0.dev20260726",
+  "cpus": 6,
+  "memory_mib": 10240,
+  "host": "Mac Colima",
+  "concurrency": 1,
+  "trials": 1,
+  "retries": 0,
+  "tasks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "cost_reporting": "Harbor agent_result.cost_usd; standard API-equivalent pricing",
+  "pricing_source": "https://github.com/BerriAI/litellm/blob/a96acb4e99c641cef07fbf4fe8b7834fad589912/model_prices_and_context_window.json",
+  "usd_per_million": {
+    "noncached_input": "8",
+    "cache_read": "0.4",
+    "output": "40"
+  }
+}
