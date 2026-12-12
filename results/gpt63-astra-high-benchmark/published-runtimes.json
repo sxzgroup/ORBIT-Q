@@ -1,0 +1,98 @@
+[
+  {
+    "task": 1,
+    "model_sec": 4.59,
+    "expert_reference_sec": 55.13,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.08325775439869398,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 2,
+    "model_sec": 2.87,
+    "expert_reference_sec": 5.3,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.5415094339622641,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 3,
+    "model_sec": 0.71,
+    "expert_reference_sec": 4.49,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.15812917594654788,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 4,
+    "model_sec": 3.5,
+    "expert_reference_sec": 17.13,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.20431990659661414,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 5,
+    "model_sec": 5.0,
+    "expert_reference_sec": 90.76,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.05509034817100044,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 6,
+    "model_sec": 27.23,
+    "expert_reference_sec": 50.54,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.538781163434903,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 7,
+    "model_sec": 5.69,
+    "expert_reference_sec": 135.5,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.041992619926199265,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 8,
+    "model_sec": 1.4,
+    "expert_reference_sec": 50.0,
+    "expert_reference_basis": "estimated",
+    "model_over_expert": 0.027999999999999997,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 9,
+    "model_sec": 9.56,
+    "expert_reference_sec": 37.02,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.25823878984332793,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 10,
+    "model_sec": 2.59,
+    "expert_reference_sec": 20.98,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.12345090562440418,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 11,
+    "model_sec": 80.46,
+    "expert_reference_sec": 176.93,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.4547561182388515,
+    "source": "timing-evidence.json"
+  },
+  {
+    "task": 12,
+    "model_sec": 5.03,
+    "expert_reference_sec": 9.68,
+    "expert_reference_basis": "measured",
+    "model_over_expert": 0.5196280991735538,
+    "source": "timing-evidence.json"
+  }
+]

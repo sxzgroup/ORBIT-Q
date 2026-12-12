@@ -1,0 +1,110 @@
+[
+  {
+    "task": 1,
+    "trial": "challenge-01__XLDa49S",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 54381,
+    "reasoning_in_output": 3030
+  },
+  {
+    "task": 2,
+    "trial": "challenge-02__h6z5Wgk",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 46163,
+    "reasoning_in_output": 1061
+  },
+  {
+    "task": 3,
+    "trial": "challenge-03__PR93df2",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 36692,
+    "reasoning_in_output": 1624
+  },
+  {
+    "task": 4,
+    "trial": "challenge-04__Bew8YTC",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 32423,
+    "reasoning_in_output": 300
+  },
+  {
+    "task": 5,
+    "trial": "challenge-05__LUzCzTY",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 30754,
+    "reasoning_in_output": 736
+  },
+  {
+    "task": 6,
+    "trial": "challenge-06__uMw3b96",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 47416,
+    "reasoning_in_output": 1574
+  },
+  {
+    "task": 7,
+    "trial": "challenge-07__983UXY6",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 48917,
+    "reasoning_in_output": 1705
+  },
+  {
+    "task": 8,
+    "trial": "challenge-08__ebwhKGH",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 44987,
+    "reasoning_in_output": 1186
+  },
+  {
+    "task": 9,
+    "trial": "challenge-09__hb4hVvB",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 38460,
+    "reasoning_in_output": 516
+  },
+  {
+    "task": 10,
+    "trial": "challenge-10__RTvty4P",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 47949,
+    "reasoning_in_output": 426
+  },
+  {
+    "task": 11,
+    "trial": "challenge-11__Z2ksb8F",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 55435,
+    "reasoning_in_output": 2330
+  },
+  {
+    "task": 12,
+    "trial": "challenge-12__bjLWXKQ",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "cli": "0.177.3",
+    "largest_request_input": 49982,
+    "reasoning_in_output": 1450
+  }
+]

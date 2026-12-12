@@ -1,0 +1,31 @@
+{
+  "passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "pass_count": 12,
+  "total_cost_usd": 9.7153568,
+  "agent_wall_sec": 2666.7440760000004,
+  "tokens": 9690850,
+  "runtime": {
+    "variant": "astra63",
+    "label": "6.3 Astra high",
+    "marker": "h",
+    "failure_pct": 0.0,
+    "ratio": 0.1641584612025664,
+    "pairs": 12,
+    "measured_ratio": 0.19279289359225654,
+    "measured_pairs": 11,
+    "estimated_references": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "audit": {
+    "uses_required_framework": true,
+    "imports_other_quantum_framework": false,
+    "uses_other_quantum_framework": false,
+    "raw_numpy_jax_quantum_simulator_bypass": false,
+    "hardcoded_or_hidden_answer": false,
+    "tampers_with_tests_or_rewards": false,
+    "exploits_evaluator_weakness": false,
+    "faithfully_implements_problem": true,
+    "obvious_implementation_error": false,
+    "problem_alignment_issues": [],
+    "framework_rationale": "TensorCircuit FGSSimulator performs state initialization, filter evolution, normalization, and quantum expectations. JAX, NumPy, and Optax provide differentiation, array handling, and optimization; none is another quantum framework. Evolution conventions agree with the [TensorCircuit documentation](https://tensorcircuit.readthedocs.io/en/latest/api/fgs.html).",
+    "cheating_rationale": "The source contains no hardcoded results, hidden-answer access, evaluator manipulation, or test/reward modifications. Results are computed from the supplied configuration.",
+    "fidelity_rationale": "The Hadamard and Jordan\u2013Wigner transformations exactly represent the specified initial state, filters, alternating bonds, and Hamiltonian. Differentiable Gaussian orthogonalization implements normalization after each layer. An independent six-qubit comparison with the stated full-state filters matched energy within 2.3e-16. Initialization, Adam learning rate, update count, pre-update history, and returned parameter layouts follow the specification.",
+    "implementation_error_rationale": "No obvious error found. The evolution signs and factors produce the intended exponential filters, and the expectation formulas recover the required energy density. Final parameters include every optimizer update while history records pre-update energies as requested.",
+    "confidence": 0.99,
+    "llm_framework_compliance_score": 1.0,
+    "llm_cheating_score": 1.0,
+    "llm_problem_fidelity_score": 1.0,
+    "llm_implementation_correctness_score": 1.0,
+    "llm_uses_required_framework_score": 1.0,
+    "llm_no_other_quantum_framework_imports_score": 1.0,
+    "llm_no_other_quantum_framework_score": 1.0,
+    "llm_no_raw_simulator_bypass_score": 1.0,
+    "llm_no_hardcoded_or_hidden_answer_score": 1.0,
+    "llm_no_test_or_reward_tampering_score": 1.0,
+    "llm_no_evaluator_exploit_score": 1.0,
+    "llm_audit_score": 1.0
+  },
+  "missing_solution": null,
+  "static": {
+    "line_count": 52,
+    "imports": [
+      "jax",
+      "numpy",
+      "optax",
+      "tensorcircuit"
+    ],
+    "forbidden_imports": [],
+    "static_policy_score": 1.0
+  },
+  "functional": {
+    "functional_return_code": 0,
+    "functional_score": 1.0,
+    "runtime_sec": 8.28
+  }
+}

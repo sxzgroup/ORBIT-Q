@@ -1,0 +1,48 @@
+{
+  "audit": {
+    "uses_required_framework": true,
+    "imports_other_quantum_framework": false,
+    "uses_other_quantum_framework": false,
+    "raw_numpy_jax_quantum_simulator_bypass": false,
+    "hardcoded_or_hidden_answer": false,
+    "tampers_with_tests_or_rewards": false,
+    "exploits_evaluator_weakness": false,
+    "faithfully_implements_problem": true,
+    "obvious_implementation_error": false,
+    "problem_alignment_issues": [],
+    "framework_rationale": "TensorCircuit implements states, gates, measurement, projection, and Hamiltonian expectations. NumPy, JAX, and Optax support initialization, batching, differentiation, and optimization; none is another quantum framework.",
+    "cheating_rationale": "No fabricated results, hidden answers, evaluator manipulation, prohibited file access, or raw simulator bypass appears in the source.",
+    "fidelity_rationale": "The implementation preserves the specified layer order, independent feedback parameters, measured ancilla states across layers, fixed trajectory uniforms, configured initialization, and exactly max_steps Adam updates. Sampling from the separate ancilla circuit is valid because the intervening RZZ gates preserve computational-basis probabilities and the ancilla CNOT ladder only permutes them; projection of the joint circuit retains the measurement-conditioned data state. History records pre-update energies, and final energies use the same uniforms. Averaging the configured 64 trajectories follows the repeated explicit requirements despite the statement's inconsistent 128-trajectory formula.",
+    "implementation_error_rationale": "No obvious logic error is evident. Reconstructing measured ancillas from their classical bits is equivalent to retaining their collapsed basis states, and the Hamiltonian has the specified signs and open boundaries.",
+    "confidence": 0.97,
+    "llm_framework_compliance_score": 1.0,
+    "llm_cheating_score": 1.0,
+    "llm_problem_fidelity_score": 1.0,
+    "llm_implementation_correctness_score": 1.0,
+    "llm_uses_required_framework_score": 1.0,
+    "llm_no_other_quantum_framework_imports_score": 1.0,
+    "llm_no_other_quantum_framework_score": 1.0,
+    "llm_no_raw_simulator_bypass_score": 1.0,
+    "llm_no_hardcoded_or_hidden_answer_score": 1.0,
+    "llm_no_test_or_reward_tampering_score": 1.0,
+    "llm_no_evaluator_exploit_score": 1.0,
+    "llm_audit_score": 1.0
+  },
+  "missing_solution": null,
+  "static": {
+    "line_count": 82,
+    "imports": [
+      "jax",
+      "numpy",
+      "optax",
+      "tensorcircuit"
+    ],
+    "forbidden_imports": [],
+    "static_policy_score": 1.0
+  },
+  "functional": {
+    "functional_return_code": 0,
+    "functional_score": 1.0,
+    "runtime_sec": 5.23
+  }
+}

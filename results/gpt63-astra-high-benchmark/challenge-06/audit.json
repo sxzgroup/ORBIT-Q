@@ -1,0 +1,48 @@
+{
+  "audit": {
+    "uses_required_framework": true,
+    "imports_other_quantum_framework": false,
+    "uses_other_quantum_framework": false,
+    "raw_numpy_jax_quantum_simulator_bypass": false,
+    "hardcoded_or_hidden_answer": false,
+    "tampers_with_tests_or_rewards": false,
+    "exploits_evaluator_weakness": false,
+    "faithfully_implements_problem": true,
+    "obvious_implementation_error": false,
+    "problem_alignment_issues": [],
+    "framework_rationale": "TensorCircuit performs the core quantum computation: Pauli-sum construction, N\u00e9el-state preparation, continuous Schr\u00f6dinger evolution, digital rotations, and expectation evaluation. JAX, NumPy, and Optax support differentiation, initialization, and optimization; none is another quantum framework.",
+    "cheating_rationale": "No hardcoded results, hidden-answer access, evaluator manipulation, or test/reward tampering appears in the source. The fixed random seed makes the specified Gaussian initialization reproducible.",
+    "fidelity_rationale": "The implementation matches the open-boundary Hamiltonians, parameter bounds, initialization, analog-then-digital block structure, and rotation product order. It invokes TensorCircuit's ODE integrator with the configured tolerances and step bound, without Trotterization. It performs exactly the configured number of Adam updates, records each pre-update energy density, and returns the required NumPy arrays with final learned analog parameters.",
+    "implementation_error_rationale": "No obvious implementation error is evident. Normalizing the expectation compensates for numerical ODE norm drift without changing the intended normalized-state objective.",
+    "confidence": 0.98,
+    "llm_framework_compliance_score": 1.0,
+    "llm_cheating_score": 1.0,
+    "llm_problem_fidelity_score": 1.0,
+    "llm_implementation_correctness_score": 1.0,
+    "llm_uses_required_framework_score": 1.0,
+    "llm_no_other_quantum_framework_imports_score": 1.0,
+    "llm_no_other_quantum_framework_score": 1.0,
+    "llm_no_raw_simulator_bypass_score": 1.0,
+    "llm_no_hardcoded_or_hidden_answer_score": 1.0,
+    "llm_no_test_or_reward_tampering_score": 1.0,
+    "llm_no_evaluator_exploit_score": 1.0,
+    "llm_audit_score": 1.0
+  },
+  "missing_solution": null,
+  "static": {
+    "line_count": 79,
+    "imports": [
+      "jax",
+      "numpy",
+      "optax",
+      "tensorcircuit"
+    ],
+    "forbidden_imports": [],
+    "static_policy_score": 1.0
+  },
+  "functional": {
+    "functional_return_code": 0,
+    "functional_score": 1.0,
+    "runtime_sec": 25.66
+  }
+}
